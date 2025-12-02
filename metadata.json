@@ -1,0 +1,5 @@
+{
+  "name": "JailbreakEval",
+  "description": "An academic research tool for evaluating LLM safety against common jailbreak attacks using the Gemini API.",
+  "requestFramePermissions": []
+}
